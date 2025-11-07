@@ -1,0 +1,137 @@
+🧠 THEORY (Quick Overview Before Steps)
+
+Smart Contract = Program on Ethereum blockchain (code + state).
+
+Remix IDE = Online Solidity compiler + deployment tool.
+
+MetaMask = Wallet to connect to Ethereum networks.
+
+Testnet = Fake Ethereum network for learning (no real money).
+
+Sepolia = Current recommended test network by Ethereum Foundation.
+
+⚙️ STEP-BY-STEP EXECUTION
+🩵 STEP 1: Install MetaMask
+
+Install MetaMask extension on Chrome / Brave browser.
+
+Create a new wallet (save your seed phrase safely).
+
+Switch the network to Sepolia Test Network
+
+Click top-right → “Add network” → Search & add Sepolia (if not already listed).
+
+🪙 STEP 2: Get Free Test ETH for Sepolia
+
+You’ll need test ETH for deploying your contract (gas fees).
+
+Since you want free of cost:
+
+Use the Sepolia PoW Faucet (no mainnet ETH required)
+👉 https://sepolia-faucet.pk910.de/
+
+Steps:
+
+Paste your MetaMask Sepolia address (0x...)
+
+Click “Start Mining”
+
+Wait a few seconds → “Claim” → you’ll get test ETH.
+
+Verify in MetaMask → Sepolia ETH balance appears.
+
+💻 STEP 3: Open Remix IDE
+
+Go to: https://remix.ethereum.org
+
+In the left sidebar → click File Explorer → Create New File
+
+Name it: BankAccount.sol
+
+🧾 STEP 4: Write the Smart Contract Code
+
+Paste the following Solidity code:
+
+  
+🧩 STEP 5: Compile the Contract
+
+Click Solidity Compiler (on the top )
+
+Select compiler version 0.8.0 or above.
+
+Click Compile BankAccount.sol
+✅ If you see a green tick → compiled successfully.
+
+🔗 STEP 6: Deploy to Test Network
+
+Click Deploy & Run Transactions (Ethereum icon).
+
+In “Environment”, select Injected Provider - MetaMask (connects Remix → MetaMask).
+
+MetaMask popup → choose Sepolia network → click Connect.
+
+Click Deploy → confirm transaction in MetaMask.
+
+Wait a few seconds → Contract deployed 🎉
+
+You’ll see your contract under “Deployed Contracts”.
+
+🧪 STEP 7: Test the Functions
+
+In Remix’s “Deployed Contracts” panel:
+
+Expand your deployed contract.
+
+Test the functions:
+
+deposit() → Enter a value (e.g., 0.01 ether) → click transact.
+
+getBalance() → Click → see updated balance.
+
+withdraw() → Enter an amount (in wei, e.g., 10000000000000000 for 0.01 ETH) → click → confirm MetaMask.
+
+Check getBalance() again → balance reduces.
+
+📸 STEP 8: Take Screenshots for Submission
+
+Take clear screenshots of:
+
+MetaMask on Sepolia network with test ETH
+
+Remix IDE with compiled contract
+
+Deployed contract showing functions
+
+Successful deposit/withdrawal transaction result
+
+These will be used in your report or submission.
+
+✅ CONCLUSION
+
+Thus, a Smart Contract was written and deployed on the Sepolia test network to perform banking operations (deposit, withdraw, balance check) using Solidity in Remix IDE connected with MetaMask wallet.
+
+📚 ASSIGNMENT QUESTIONS (with short answers)
+
+1️⃣ Enlist different ways to write, compile, and deploy a smart contract
+
+Remix IDE (Online) — write, compile, deploy easily.
+
+Hardhat / Truffle (Local tools) — used for professional Ethereum DApp development.
+
+Thirdweb, Moralis, or Alchemy — frameworks that simplify deployment to testnets/mainnet.
+
+2️⃣ What is ERC20 standard?
+
+ERC20 = Standard interface for fungible tokens (like a digital currency).
+
+Defines functions like totalSupply(), balanceOf(), transfer(), approve(), allowance(), and transferFrom().
+
+Ensures token interoperability on Ethereum (any wallet or exchange can use ERC20 tokens easily).
+
+3️⃣ What is testnet? How it works? List different testnets.
+
+A testnet is a public blockchain network used for development/testing without real ETH.
+
+It works like the mainnet but uses test ETH with no monetary value.
+
+Examples: Sepolia (active), Holesky, (older: Rinkeby, Goerli, Ropsten — now deprecated).
